@@ -4,6 +4,7 @@ Welcome to the tecobrary-server-api-v2 wiki!
 
 * 프로젝트의 내용에 관련된 내용은 모두 [tecobrary-wiki](https://github.com/milzipmoza-developers/tecobrary-wiki/wiki)에서 관리합니다.
 * tecobrary-server-api-v2 의 위키는 프로젝트 참여자 간의 소통과 회고를 목적으로 작성합니다.
+    * 회의록, 회고록 등을 문서화 합니다.
 
 ## 프로젝트 참여자
 
